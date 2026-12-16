@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube Clone</title>
+    <link rel="icon" href="../img/photo_2026-09-06_14-28-22.jpg">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/media.css">
+    <script src="../script.js"></script>
+    <style>
+        body, html {
+            overflow-y: scroll;
+        }
+        .shorts-box{
+            display: none;
+        }
+        .name {
+            color: black;
+        }
+        @media (min-width: 1025px){
+        .content {
+            display: flex;
+        }
+        #home-content {
+            display: grid;
+            place-items: center;
+        }
+        .video-box {
+            display: grid;
+            justify-items: baseline;
+            align-items: center;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 10px;
+        }
+        .video {
+            width: 33vw;
+            display: grid;
+            place-items: center;
+        }
+        .thum {
+            width: 30vw;
+            padding: 0;
+        }
+        .blog-inf h2 {
+            width: 26vw;
+        }
+        }
+        @media (max-width: 1440px) {
+            .but:nth-child(3){
+                display: none;
+            }
+        }
+        @media (max-width: 1024px) and (min-width: 801px) {
+            .video-box {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+            .video {
+                width: 49vw;
+            }
+            .thum {
+                width: 48vw;
+            }
+            .blog-inf h2 {
+                width: 40vw;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header"></div>
+    <div class="nav"></div>
+    <div class="telefon-head"></div>
+    <div class="video-container">
+        <div class="video-player">
+            <video class="video-card" id="video" controls></video>
+            <h1 class="video-title"></h1>
+            <p class="name"></p>
+            <div class="inf-container">
+                <div class="blog-infor">
+                    <img src="" alt="profile" class="blog-profil bloger-img">
+                    <a href="mychannel.html">
+                        <h2 class="blog-name"></h2>
+                        <p class="obunalar"></p>
+                    </a>
+                    <button>Suscribe</button>
+                </div>
+                <div class="video-button">
+                    <div class="like-dislike">
+                        <button class="like">
+                            <svg class="svg" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" ><path d="M720-120H280v-520l280-280 50 50q7 7 11.5 19t4.5 23v14l-44 174h258q32 0 56 24t24 56v80q0 7-2 15t-4 15L794-168q-9 20-30 34t-44 14Zm-360-80h360l120-280v-80H480l54-220-174 174v406Zm0-406v406-406Zm-80-34v80H160v360h120v80H80v-520h200Z"/></svg>
+                            <p id="like"></p>
+                        </button>
+                        <button>
+                            <svg class="svg" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" ><path d="M240-840h440v520L400-40l-50-50q-7-7-11.5-19t-4.5-23v-14l44-174H120q-32 0-56-24t-24-56v-80q0-7 2-15t4-15l120-282q9-20 30-34t44-14Zm360 80H240L120-480v80h360l-54 220 174-174v-406Zm0 406v-406 406Zm80 34v-80h120v-360H680v-80h200v520H680Z"/></svg>
+                        </button>
+                    </div>
+                    <div class="but">
+                        <button>
+                            <svg class="svg" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 24 24"  focusable="false" aria-hidden="true" style="pointer-events: none; display: inherit; "><path d="M10 3.158V7.51c-5.428.223-8.27 3.75-8.875 11.199-.04.487-.07.975-.09 1.464l-.014.395c-.014.473.578.684.88.32.302-.368.61-.73.925-1.086l.244-.273c1.79-1.967 3-2.677 4.93-2.917a18.011 18.011 0 012-.112v4.346a1 1 0 001.646.763l9.805-8.297 1.55-1.31-1.55-1.31-9.805-8.297A1 1 0 0010 3.158Zm2 6.27v.002-4.116l7.904 6.688L12 18.689v-4.212l-2.023.024c-1.935.022-3.587.17-5.197 1.024a9 9 0 00-1.348.893c.355-1.947.916-3.39 1.63-4.425 1.062-1.541 2.607-2.385 5.02-2.485L12 9.428Z"></path></svg>
+                        </button>
+                    </div>
+                    <div class="but">
+                        <button>
+                            <svg class="svg" xmlns="http://www.w3.org/2000/svg"   viewBox="0 -960 960 960" focusable="false" aria-hidden="true" style="pointer-events: none; display: inherit; "><path d="M480-80q0-83-31.5-156T363-363q-54-54-127-85.5T80-480q83 0 156-31.5T363-597q54-54 85.5-127T480-880q0 83 31.5 156T597-597q54 54 127 85.5T880-480q-83 0-156 31.5T597-363q-54 54-85.5 127T480-80Z"></path></svg>
+                        </button>
+                    </div>
+                    <div class="but">
+                        <button>
+                            <svg class="svg" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" ><path d="M200-120v-640q0-33 23.5-56.5T280-840h400q33 0 56.5 23.5T760-760v640L480-240 200-120Zm80-122 200-86 200 86v-518H280v518Zm0-518h400-400Z"/></svg>
+                        </button>
+                    </div>
+                    <div class="but">
+                        <button><h4 class="svg">...</h4></button>
+                    </div>
+                </div>
+            </div>
+            <div class="descriptions">
+                <h3 class="video-inf"></h3>
+                <p class="video-information"></p>
+            </div>
+        </div>
+        <div class="sidebar-video">
+            <div class="video-menu">
+                <div id="home-content"></div>
+            </div>
+        </div>
+    </div>
+        <div class="telefon-footer"></div>
+</body>
+</html>

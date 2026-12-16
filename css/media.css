@@ -1,0 +1,315 @@
+:root {
+    --darkmode-: white;
+    --darkmode-style-: #606060;
+    --darkmode-font-: black;
+    --darkmode-style-button-: whitesmoke;
+}
+@media (max-width: 1024px) {
+    /* ========== HEADER =============*/
+    .create {
+        display: none;
+    }
+    /* ========== /HEADER =============*/
+    /* ========== VIDEO CONTENT=============*/
+    .video-container {
+        display: grid;
+        place-content: center;
+    }
+    .video-player {
+        width: 99vw;
+    }
+    .video-card {
+        width: 99vw;
+    }
+    /* ========== /VIDEO CONTENT=============*/
+    /* ==========SHORTS CONTENT=============*/
+    .shorts-player{ 
+        width: 98%;
+        justify-content: center;
+        
+    }
+    .player {
+        position: relative;
+    }
+    .shorts-infor {
+        color: var(--darkmode-);
+        position: absolute;
+        z-index: 100;
+        margin-left: 2vh;  
+    }
+    .shorts-infor button {
+        background-color: var(--darkmode-);
+        color: var(--darkmode-font-);
+        min-width: 50px;
+        min-height: 25px;
+        font-size: 8px;
+    }
+    #shorts-title {
+        -webkit-line-clamp: 1;
+        line-clamp: 1;
+        min-width: 300px;
+    }
+    /* ========== /SHORTS CONTENT=============*/
+}
+
+@media (max-width: 800px) {
+    /* ========== HEADER =============*/
+    .header {
+        display: none;
+    }
+    .telefon-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        height: 50px;
+        position: fixed;
+        top: 0px;
+        background-color: var(--darkmode-);
+    }
+    .logo {
+        margin-left: 10px;
+    }
+    .head-but {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin-right: 10px;
+    }
+    .telefon-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        position: fixed;
+        width: 100%;
+        height: 50px;
+        bottom: 0;
+        background-color: var(--darkmode-);
+    }
+    .telbut svg {
+        width: 40px;
+        height: 40px;
+    }
+    .telbut img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+    }
+    /* ========== /HEADER =============*/
+    /* ========= CONTENT ========= */
+    .container-video {
+        margin-top: 60px;
+        height: calc(100vh - 110px);
+        height: calc(100dvh - 110px);
+    }
+    .catagories button:last-child{
+        display: none;
+    }
+    .shorts-icon {
+        margin: 0;
+    }
+    /* ========= /CONTENT ========= */
+    /* ========= VIDEO PLAYER ========= */
+    .video-container {
+        margin: 60px 0;
+    }
+    .name {
+        display: flex;
+        font-size: clamp(15px, 1vw, 20px);
+        color: var(--darkmode-);
+    }
+    .video-title, .name {
+        margin-left: 5px;
+    }
+    .blog-name, .obunalar, #like, .descriptions {
+        display: none;
+    }
+    .like-dislike {
+        gap: 10px;
+    }
+    .like-dislike button, .like-dislike button:focus, .video-button button {
+        border: none;
+        outline: none;
+        min-width: 30px;
+        min-height: 30px;
+    }
+    .video-button {
+        gap: 5px;
+    }
+    .but:nth-child(4){
+        display: none;
+    }
+    .blog-infor {
+        gap: 5px;
+    }
+    /* ========= /VIDEO PLAYER ========= */
+    /* ========= SHORTS PLAYER ========= */
+    .short-container {
+        width: 100vw;
+        margin: 0;
+        padding: 0;
+        background-color: var(--darkmode-font-);
+        color: var(--darkmode-);
+    }
+    .shorts-player {
+        width: 100%;
+        height: calc(100vh - 50px);
+        height: calc(100dvh - 50px);
+    }
+    .player {
+        margin: 0;
+        padding: 0;
+    }
+    #shorts-video {
+        aspect-ratio: auto;
+        width: 100%;
+        height: calc(100vh - 50px);
+        height: calc(100dvh - 50px);
+        max-width: 100vw;
+        object-fit: contain;
+    }
+    .shorts-infor {
+        margin: 0 0 5px 0;
+        left: 5px;
+        right: 20px;
+    }
+    #shorts-title {
+        min-width: 250px;
+    }
+    .shorts-but {
+        position: fixed;
+        right: 5px;
+    }
+    .bloger-img {
+        min-width: 25px;
+        min-height: 25px;
+    }
+    .blog-infor {
+        margin-bottom: 10px;
+    }
+    .shorts-but button {
+        background: transparent;
+        border: none;
+        outline: none;
+        box-shadow: none;
+    }
+    .shorts-but svg {
+        fill: var(--darkmode-);
+    }
+    .scroll {
+        display: none;
+    }
+    /* ========= /SHORTS PLAYER ========= */
+}
+
+
+
+
+
+/* ==========VIDEO-SHORTS CONTENT=============*/
+@media (max-width: 7680px) {
+    .video-box {
+        grid-template-columns: repeat(5, 1fr);
+    }
+    .video {
+        width: 18.5vw;
+    }
+    .blog-inf h2 {
+        width: 13.5vw;
+    }
+    .thum {
+        width: 17.5vw;
+    }
+    .shorts-container {
+        grid-template-columns: repeat(8, 1fr);
+    }
+    .shorts-card {
+        width: 12vw;
+    }
+    .shortsimg img {
+        width: 11vw;
+    }
+    .shorts-information h3 {
+        width: 11vw;
+    }
+}
+@media (max-width: 2560px) {
+    .video-box {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .video {
+        width: 31vw;
+    }
+    .blog-inf h2 {
+        width: 26vw;
+    }
+    .thum {
+        width: 30vw;
+    }
+    .shorts-container {
+        grid-template-columns: repeat(5, 1fr);
+    }
+    .shorts-card {
+        width: 20vw;
+    }
+    .shortsimg img {
+        width: 19vw;
+    }
+    .shorts-information {
+        width: 18vw;
+    }
+}
+@media (max-width: 1024px) {
+    .video-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .video {
+        width: 47vw;
+    }
+    .blog-inf h2 {
+        width: 40vw;
+    }
+    .thum {
+        width: 46vw;
+    }
+    .shorts-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .shorts-card {
+        width: 32vw;
+    }
+    .shortsimg img {
+        width: 30vw;
+    }
+    .shorts-information {
+        width: 29vw;
+    }
+}
+@media (max-width: 800px) {
+    .video-box {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .video {
+        width: 95vw;
+    }
+    .thum {
+        width: 94vw;
+    }
+    .blog-inf h2 {
+        width: 80vw;
+    }
+    .shorts-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .shorts-card {
+        width: 45vw;
+    }
+    .shortsimg img {
+        width: 45vw;
+    }
+    .shorts-information {
+        width: 43vw;
+    }
+}
+/* ==========/VIDEO-SHORTS CONTENT=============*/

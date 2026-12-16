@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube Clone</title>
+    <link rel="icon" href="../img/photo_2026-09-06_14-28-22.jpg">
+    <script src="../script.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/media.css">
+    <style>
+        @media (min-width: 801px){
+            .name {
+                display: none;
+            }
+        }
+        .blog-infor {
+            width: 30vw;
+        }
+        .telefon-head {
+            display: none;
+        }
+        .but:nth-child(4){
+            display: grid;
+        }
+        #like {
+            display: inline;    
+        }
+    </style>
+</head>
+<body>
+    <div class="header"></div>
+    <div class="nav"></div>
+    <div class="telefon-head"></div>
+    <div class="short-container">
+        <div class="shorts-player">
+            <div class="shorts-infor">
+                <div class="blog-infor">
+                    <img class="blog-profil bloger-img" src="" alt="profile">
+                    <h3 class="blog-name"></h3>
+                    <h3 class="name"></h3>
+                    <button class="subs">Suscribe</button>
+                </div>
+                <div id="shorts-title"><h1></h1></div>
+            </div>
+            <div class="player">
+                <video id="shorts-video" autoplay loop playsinline></video>
+            </div>
+            
+            <div class="shorts-but">
+                <div class="but">
+                    <button>
+                        <svg class="svg" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" ><path d="M720-120H280v-520l280-280 50 50q7 7 11.5 19t4.5 23v14l-44 174h258q32 0 56 24t24 56v80q0 7-2 15t-4 15L794-168q-9 20-30 34t-44 14Zm-360-80h360l120-280v-80H480l54-220-174 174v406Zm0-406v406-406Zm-80-34v80H160v360h120v80H80v-520h200Z"/></svg>
+                    </button>
+                        <p id="like"></p>
+                </div>
+                <div class="but">
+                    <button>
+                        <svg class="svg" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" ><path d="M240-400h320v-80H240v80Zm0-120h480v-80H240v80Zm0-120h480v-80H240v80ZM80-80v-720q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H240L80-80Zm126-240h594v-480H160v525l46-45Zm-46 0v-480 480Z"/></svg>
+                    </button>
+                        <p class="coment"></p>
+                </div>
+                <div class="but">
+                    <button>
+                        <svg class="svg" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 24 24"  focusable="false" aria-hidden="true" style="pointer-events: none; display: inherit; "><path d="M10 3.158V7.51c-5.428.223-8.27 3.75-8.875 11.199-.04.487-.07.975-.09 1.464l-.014.395c-.014.473.578.684.88.32.302-.368.61-.73.925-1.086l.244-.273c1.79-1.967 3-2.677 4.93-2.917a18.011 18.011 0 012-.112v4.346a1 1 0 001.646.763l9.805-8.297 1.55-1.31-1.55-1.31-9.805-8.297A1 1 0 0010 3.158Zm2 6.27v.002-4.116l7.904 6.688L12 18.689v-4.212l-2.023.024c-1.935.022-3.587.17-5.197 1.024a9 9 0 00-1.348.893c.355-1.947.916-3.39 1.63-4.425 1.062-1.541 2.607-2.385 5.02-2.485L12 9.428Z"></path></svg>
+                    </button>
+                    <p class="share"></p>
+                </div>
+                <div class="but">
+                    <button>
+                        <svg class="svg" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 24 24"  focusable="false" aria-hidden="true" style="pointer-events: none; display: inherit; "><path d="M10.564 1.095a11 11 0 00-9.189 8.058 1 1 0 101.932.517A8.999 8.999 0 0119.481 7H18a1 1 0 100 2h5V4a1 1 0 00-2 0v1.679a11 11 0 00-10.436-4.584ZM12 7a1 1 0 00-1 1v3H8a1 1 0 000 2h3v3a1 1 0 002 0v-3h3a1 1 0 000-2h-3V8a1 1 0 00-1-1Zm8.693 7.33A9 9 0 014.517 17H6a1 1 0 000-2H1v5a1 1 0 102 0v-1.68a11 11 0 0019.625-3.472 1 1 0 10-1.932-.518Z"></path></svg>
+                    </button>
+                    <p class="remix"></p>
+                </div>
+                <div class="shorts-profile">
+                    <img src="" alt="">
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll">
+            <a id="prev" href="">
+               <button>
+                    <svg class="svg" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" ><path d="M440-160v-487L216-423l-56-57 320-320 320 320-56 57-224-224v487h-80Z"/></svg>
+                </button>
+            </a>
+            <a id="next" href="">
+                <button>
+                    <svg class="svg" xmlns="http://www.w3.org/2000/svg"  viewBox="0 -960 960 960" ><path d="M440-800v487L216-537l-56 57 320 320 320-320-56-57-224 224v-487h-80Z"/></svg>
+                </button>
+            </a>
+        </div>
+    </div>
+    <div class="telefon-footer"></div>
+</body>
+</html>
